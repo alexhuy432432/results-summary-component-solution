@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>Frontend Mentor | Results summary component</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style>
+      .attribution {
+        font-size: 11px;
+        text-align: center;
+      }
+      .attribution a {
+        color: hsl(228, 45%, 44%);
+      }
+    </style>
+  </head>
+  <body
+    class="d-flex justify-content-center align-items-center min-vh-100 bg-light"
+  >
+    <div class="result-card bg-white shadow rounded-4 overflow-hidden">
+      <div class="result-left text-center text-white p-4">
+        <h5>Your Result</h5>
+        <div
+          class="score-circle mx-auto d-flex justify-content-center align-items-center rounded-circle"
+        >
+          <div>
+            <h1 class="fw-bold display-5">76</h1>
+            <p class="m-0">of 100</p>
+          </div>
+        </div>
+        <h3 class="fw-bold mt-3">Great</h3>
+        <p class="px-3">
+          You scored higher than 65% of people who have taken these tests.
+        </p>
+      </div>
+
+      <div class="result-right p-4">
+        <h5 class="fw-bold mb-3">Summary</h5>
+
+        <div
+          class="summary-item d-flex justify-content-between p-3 rounded-3 mb-2 bg-danger-subtle"
+        >
+          <div class="summary-item-icon">
+            <img src="/assets/images/icon-reaction.svg" width="18" />
+          </div>
+          <span class="d-flex">Reaction</span>
+          <strong class="ms-auto"
+            >80 <span class="opacity-75">/ 100</span></strong
+          >
+        </div>
+
+        <div
+          class="summary-item d-flex justify-content-between p-3 rounded-3 mb-2 bg-warning-subtle"
+        >
+          <div class="summary-item-icon">
+            <img src="/assets/images/icon-memory.svg" width="18" />
+          </div>
+          <span class="d-flex">Memory</span>
+          <strong class="ms-auto"
+            >92 <span class="opacity-75">/ 100</span></strong
+          >
+        </div>
+
+        <div
+          class="summary-item d-flex justify-content-between p-3 rounded-3 mb-2 bg-success-subtle"
+        >
+          <div class="summary-item-icon">
+            <img src="/assets/images/icon-verbal.svg" width="18" />
+          </div>
+          <span class="d-flex">Verbal</span>
+          <strong class="ms-auto"
+            >61 <span class="opacity-75">/ 100</span></strong
+          >
+        </div>
+
+        <div
+          class="summary-item d-flex justify-content-between p-3 rounded-3 mb-2 bg-primary-subtle"
+        >
+          <div class="summary-item-icon">
+            <img src="/assets/images/icon-visual.svg" width="18" />
+          </div>
+          <span class="d-flex">Visual</span>
+          <strong class="ms-auto"
+            >73 <span class="opacity-75">/ 100</span></strong
+          >
+        </div>
+        <button class="btn-button w-100 py-2 rounded-pill">Continue</button>
+      </div>
+    </div>
+  </body>
+</html>
