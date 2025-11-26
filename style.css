@@ -1,6 +1,6 @@
 body {
-
 font-size: 18px;
+background: hsl(241, 100%, 89%);
 }
 
 @font-face { font-family: HankenGrotesk; src: url('fonts/HankenGrotesk-VariableFont_wght.ttf'); }
@@ -63,6 +63,7 @@ display: flex;
 align-items: center;
 gap: 10px;
 }
+
 .summary-item-icon {
 width: 20px;
 display: flex;
